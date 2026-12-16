@@ -1,0 +1,640 @@
+Gender,Married,Dependents,Education,Employment_Status,Applicant_Income,Coapplicant_Income,Loan_Amount,Loan_Term,Credit_History,Property_Area,Age,Actual_Status,KNN_Prediction,SVM_Prediction,Naive_Prediction,Decision_Prediction
+Male,Yes,1,Graduate,Unemployed,15000.0,29469.4414638698,151945.79140086652,300,1,Urban,33.43659384057781,Approved,Approved,Approved,Approved,Approved
+Male,Yes,3,Graduate,Salaried,88939.55768707466,6625.942746845087,158522.14993606813,120,0,Urban,22.91442646941597,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Self-Employed,81615.61451109244,10788.011833870867,197297.0480319719,60,0,Rural,29.845177598187234,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,3,Graduate,Salaried,50046.54953141921,0.0,103779.5715885001,360,1,Rural,46.15745811182813,Approved,Approved,Approved,Approved,Approved
+Male,No,3,Not Graduate,Self-Employed,72211.71490567646,12344.073667375886,115961.67767104866,300,1,Urban,50.90189887528604,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Self-Employed,73964.46627227179,22074.57710864381,142591.07332508854,60,0,Semiurban,37.480923185417154,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Not Graduate,Salaried,37926.60342939262,12839.985784268869,130434.844802977,300,1,Urban,44.27956440069052,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,115104.35487439804,30803.39770822969,119110.1863259486,360,0,Urban,47.62668423693231,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,3,Not Graduate,Salaried,65665.75743092284,12661.02199546406,116545.16199311434,120,1,Semiurban,44.7862762142489,Approved,Approved,Approved,Approved,Approved
+Female,Yes,3,Graduate,Salaried,76508.3269797606,2604.1198747497183,108070.96702592488,60,1,Semiurban,21.0,Approved,Approved,Approved,Approved,Approved
+Male,No,3,Graduate,Salaried,45012.84621154445,3869.358988128224,75587.08935884837,180,0,Urban,39.32057058386285,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,1,Graduate,Self-Employed,92870.8301824106,10641.426450185932,156527.11462141792,240,0,Rural,41.25933097226911,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Graduate,Self-Employed,32397.970835702174,12188.359575354429,139364.00415345404,60,0,Urban,32.12337413419617,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Self-Employed,58921.90301988522,12152.105904846048,225514.33256365728,300,0,Urban,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,3,Graduate,Salaried,84359.18304611117,13495.318585050178,171838.38755552488,180,1,Semiurban,42.38047364592616,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Not Graduate,Self-Employed,65620.18500563613,2152.7223358253286,157014.6712850272,300,0,Rural,36.52635480037422,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,26867.535846444523,27065.357234543026,105786.19818197913,300,0,Urban,42.54885277847484,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Not Graduate,Salaried,91863.73253278794,8454.6642900169,33203.465147245166,300,0,Urban,40.608629369110105,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,72510.16033662071,21443.105001082004,139365.51328474405,60,1,Rural,36.52793847468804,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,78904.23069222967,9735.176452050771,214098.9181188343,180,1,Semiurban,21.250503876957616,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Self-Employed,66263.6894772996,26911.73044940096,169543.495390098,180,1,Urban,21.8929025153828,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Self-Employed,59723.24507811526,27666.612531984123,172753.77878601852,60,0,Urban,32.639235286979066,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Not Graduate,Salaried,79028.98554116173,20163.96667786579,205060.97903638543,60,0,Rural,45.63485555798951,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Not Graduate,Salaried,36005.49469819573,7815.160148388835,162818.04918692328,240,0,Urban,44.09109221681787,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,44892.34135293355,20182.18950445412,110185.49055039548,240,0,Urban,43.00547830989954,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,62789.95592294918,15187.905113079409,132253.9323150383,180,1,Rural,52.53510065987358,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,59859.10029038891,20308.015836727296,127464.67204113706,60,1,Semiurban,26.999817871448226,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Self-Employed,67166.89022152007,20981.721503347944,160089.25536854766,240,1,Rural,28.95858299858856,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,61386.88674072501,14623.12879257762,162305.88531882918,360,0,Rural,24.147330484769636,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Not Graduate,Salaried,18651.15799920247,1166.592230283895,118540.0196514838,120,1,Semiurban,36.63953960856937,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Not Graduate,Self-Employed,90047.14104192056,16351.90340987386,111156.8950689304,300,0,Semiurban,28.7123554835232,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Not Graduate,Salaried,68419.4588877878,14839.459607514138,209237.19493533403,360,0,Urban,31.25068981534698,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Not Graduate,Salaried,70993.66372580519,21611.529286613462,109847.87994678775,240,1,Urban,31.79955681654664,Approved,Approved,Approved,Approved,Approved
+Female,Yes,3,Not Graduate,Salaried,70033.70090337576,5086.656077657497,148554.92382510696,360,0,Urban,29.663518299201577,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,69934.28306022465,3859.186417669125,208740.7028792846,360,1,Urban,35.56680135307603,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Self-Employed,57157.06926118908,5750.7418428072615,209707.40740065632,360,1,Urban,44.07053270019389,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Salaried,90385.67847283537,20614.72629826133,92249.57513000489,180,1,Rural,52.38807170636518,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Salaried,49345.49003566193,11407.146956935834,150558.4004753164,60,1,Urban,28.82394188587396,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,37024.11929682687,22814.97239460632,96159.1513186472,120,0,Urban,36.6125529171981,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Graduate,Self-Employed,58747.2084534553,6417.839682283733,205945.6135853587,180,1,Rural,24.134721252137798,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Salaried,49626.66560757579,19137.54202947388,74006.59813122454,180,0,Semiurban,26.20764570453024,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,1,Graduate,Salaried,91230.22393453706,18143.386831314303,233884.20454499047,120,0,Urban,44.16820169567867,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Self-Employed,45841.78118651849,15439.005331233884,116667.7403521011,180,0,Urban,40.150188842129815,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Salaried,72616.23369109555,12526.596129748432,125090.40396492805,120,0,Urban,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Not Graduate,Self-Employed,32214.025395780194,13486.025080585909,178704.06410532675,180,0,Rural,42.68303183795966,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,33319.49010163591,15334.43467973151,111587.23398041147,120,0,Urban,41.65127346071343,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,1,Not Graduate,Self-Employed,33385.89737338148,21051.33015758949,236098.2144066088,60,1,Semiurban,27.844018226100488,Rejected,Approved,Rejected,Approved,Rejected
+Female,Yes,1,Graduate,Salaried,81333.49379178308,2555.135501111343,83467.54584896869,300,0,Urban,30.540137197830987,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Graduate,Self-Employed,72255.4781012514,0.0,57420.658285470665,180,1,Urban,53.8176273903036,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,73418.2249655375,8229.888232096564,170883.75503259798,300,0,Semiurban,26.2643567896342,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,77646.66124646818,7129.637210667011,208149.4797838669,180,0,Urban,24.150196982602708,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,73438.89215628995,11801.677358719207,137663.13597232624,120,0,Rural,32.66625796757273,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,3,Graduate,Salaried,49034.25407018798,5842.4495886643945,111561.65857196537,180,1,Semiurban,36.95278776541328,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Salaried,49940.50458897314,16880.73356991773,129289.46095362338,240,0,Urban,31.360658506647265,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,3,Graduate,Salaried,75657.47469897145,18149.71871555332,28512.235115872754,60,0,Urban,32.7466190916194,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Salaried,69476.65841823575,5819.809383610351,185389.5807077509,60,1,Urban,33.79872218047223,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,83543.69926368678,15722.491342362027,117094.55953086168,60,0,Rural,35.76805655929519,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Graduate,Self-Employed,53594.04390926716,7946.832760841517,135860.33949453375,180,0,Urban,39.41635273186621,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Unemployed,48310.89416299124,19120.8346487146,118616.86519866518,180,1,Urban,43.79984346931021,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Not Graduate,Salaried,67345.7462680268,18726.481864800557,164100.02712772554,240,1,Semiurban,25.53163798887164,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,101364.52083011648,16814.610634806388,120417.70923287772,300,0,Urban,28.3256241842979,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Not Graduate,Self-Employed,57426.81107295888,7935.244992342034,162579.39589994223,60,1,Rural,42.24575039112692,Rejected,Approved,Approved,Approved,Approved
+Female,Yes,0,Not Graduate,Unemployed,68375.19920254993,9557.255670754615,20000.0,60,1,Rural,36.58893149478445,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Salaried,63851.9383746261,21248.178230538757,162879.08746052184,360,1,Urban,21.0,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,60290.17998525308,13264.555824386123,241897.10149961375,60,0,Urban,41.10686203686394,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Graduate,Salaried,56333.98580947606,26711.190647375704,51189.19678048442,300,0,Urban,37.63718589325784,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Self-Employed,64206.06080443991,31037.018554669303,227305.4280215705,300,0,Urban,46.19525435471292,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Not Graduate,Salaried,109948.30252839708,0.0,90314.40728778612,240,0,Urban,34.93804564805107,Rejected,Rejected,Rejected,Rejected,Approved
+Male,No,2,Graduate,Salaried,44817.34676892604,19394.526904579907,130246.65469363952,360,0,Semiurban,42.34369931162486,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,61511.52745340076,19226.28617192566,169645.36795071958,60,1,Semiurban,44.75115075034171,Approved,Approved,Approved,Approved,Approved
+Female,No,2,Graduate,Salaried,72082.41779177036,11882.144267439751,138871.74646142934,180,1,Urban,47.41548600939676,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Unemployed,22127.70666092429,27778.56655030514,274032.5458756072,240,1,Semiurban,35.332707942356684,Rejected,Approved,Approved,Approved,Rejected
+Female,No,0,Graduate,Self-Employed,47728.24789274411,12206.497529430784,79853.54637934445,180,0,Semiurban,38.49868732792036,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Self-Employed,40746.97976162048,9897.088404369368,133832.31652806423,120,1,Rural,30.08937268863476,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,47920.29626568359,20817.817706283626,207933.3511670651,180,0,Urban,43.59819208674626,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,74903.01728569635,14766.060397560535,116181.77484821972,300,1,Urban,21.0,Approved,Approved,Approved,Approved,Approved
+Female,No,1,Graduate,Salaried,82711.31280361197,16258.865305766578,149683.2929767372,180,1,Urban,34.45299715971052,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Salaried,50005.39647696739,19289.67948548517,213584.83957612788,60,1,Urban,36.79978101808358,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Self-Employed,47847.07309253055,40031.71790905711,197458.30351190805,360,0,Semiurban,28.340173494420213,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Not Graduate,Salaried,68401.88980903683,11760.911467840782,152066.34159385017,360,0,Urban,31.718414995941743,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,50579.23388763354,15317.594565814508,103975.56061302108,240,0,Semiurban,52.80943427471129,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Graduate,Self-Employed,42765.93859487484,26435.66044928613,164161.24793053593,240,0,Semiurban,33.41802892863001,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Graduate,Salaried,64655.73485880328,11828.971674260343,20000.0,180,1,Rural,57.85522629576435,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,76257.2423767792,11532.28423233288,111070.64765941442,60,1,Semiurban,46.93538732080271,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Not Graduate,Salaried,48928.23516584011,17775.525134935317,196052.65640239627,120,0,Rural,37.52246182851557,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Unemployed,66022.14678383485,26877.13384138455,132077.69053466624,120,1,Urban,38.22010511116461,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,62747.04958814072,10971.66571525196,129866.58943816344,120,0,Urban,25.248605246242988,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Not Graduate,Salaried,15000.0,5572.247597695254,160546.30809819652,120,1,Urban,47.14066033716597,Rejected,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Salaried,61023.958037621705,4752.4924992360975,215054.8346732811,180,0,Urban,43.55350869934569,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,65295.5062195596,0.0,164687.36758369993,60,1,Urban,21.0,Approved,Approved,Approved,Approved,Approved
+Male,No,3,Graduate,Self-Employed,17562.902019828107,8270.946679905985,227931.4008535043,360,0,Urban,36.600473028742925,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Not Graduate,Salaried,22841.970972034254,0.0,113719.12717183564,240,0,Semiurban,44.00605293917102,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Self-Employed,48518.34845825461,7271.662691110362,167206.68524140326,240,0,Semiurban,50.49617050635982,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Graduate,Salaried,77383.12128778547,24886.087934991745,241123.16714968957,300,0,Semiurban,31.83035781492667,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,2,Graduate,Self-Employed,70281.25104849551,3263.696074532021,141745.86688145073,360,1,Rural,29.867745923993585,Approved,Approved,Approved,Approved,Approved
+Female,Yes,3,Graduate,Salaried,66399.30382290325,24610.93457232083,141829.63846343438,300,1,Urban,31.54658176129772,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,36930.151480304325,18366.01427562167,154736.92379164533,360,1,Rural,23.50747286035635,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Self-Employed,72190.52090417202,3848.737373365124,195361.73300288105,60,0,Urban,37.95386278135887,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,48585.07412501048,31935.47133413672,59418.00764408064,60,0,Semiurban,33.15118175251828,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,2,Not Graduate,Salaried,48565.07916087877,16239.06816521071,143110.70694038598,240,1,Urban,27.920806439403947,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,62572.34900809933,8994.933645860367,166342.6203130467,300,0,Semiurban,23.044435199368685,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Not Graduate,Salaried,49420.445838719694,17567.83257324723,164363.39645603963,240,0,Semiurban,37.57309174562643,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Unemployed,69167.73407102968,15818.443345295387,193267.9354525035,120,0,Urban,35.96737251157325,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Salaried,50617.38291579182,0.0,151967.78774970977,240,1,Urban,32.42303285061081,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Salaried,40398.75396318772,0.0,108290.29530631089,120,1,Urban,40.65419038881384,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Self-Employed,60290.17998525308,17448.973017127293,173554.02020484433,360,0,Urban,31.964179705207957,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Not Graduate,Salaried,36932.98978808081,16299.982258015953,35032.11518814693,360,1,Semiurban,36.42269585825535,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,61179.684431791946,14706.482978843054,100197.7529915054,300,0,Urban,21.37380747641234,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Not Graduate,Salaried,71585.82999202177,21636.463470328414,87682.98531895631,120,0,Urban,31.406364602252573,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Graduate,Self-Employed,60920.05494506548,29937.097590055346,202260.37910161252,360,1,Urban,24.451794469854832,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,70203.14937830367,28779.74333925414,148889.98882823376,360,0,Urban,39.26025768004338,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,69249.67248133708,12654.209703808125,154101.49646940577,180,1,Urban,35.90403542301811,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,72249.37588027204,16470.76827445974,122522.2802070207,300,1,Semiurban,32.96292735988782,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,56101.83439294638,10952.046205797067,100844.84264279252,60,1,Urban,37.89568298490593,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,101847.7455137092,28060.72203871629,129328.05988117449,300,0,Semiurban,36.04991273186569,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,67858.27021096433,11990.647070298668,120853.52522003662,120,0,Rural,55.86477158316429,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,74395.15884296363,9596.236610129456,83582.41042435663,240,1,Urban,47.150827563733344,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Not Graduate,Salaried,66522.66044484236,24970.59356453641,221163.24605328304,240,0,Semiurban,38.66135840469673,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Not Graduate,Salaried,71045.99875359047,18849.664160476343,128108.8938569174,360,0,Urban,28.267059332556688,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Graduate,Self-Employed,68364.11511775944,16148.45090277753,109076.2456934916,180,0,Urban,25.618763216680485,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,74419.93905811271,15714.208325810932,47811.56492367518,120,0,Semiurban,35.98363402199193,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,55507.33700005951,36216.31307330204,208971.22340702137,180,1,Rural,34.29875224545884,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,43313.53909016836,16849.625873420868,134670.3462660809,180,1,Urban,23.16715108362317,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Not Graduate,Salaried,80456.82943101529,24363.80134616622,159813.61692204318,360,1,Urban,50.61003547370048,Approved,Approved,Approved,Approved,Approved
+Male,Yes,3,Graduate,Salaried,48938.20366171736,17510.035431501467,73827.89709321901,300,1,Semiurban,33.91738497514755,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Self-Employed,35583.12700057955,15693.37161715348,114334.45498598945,300,1,Semiurban,43.208953233201605,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Self-Employed,89312.97537843109,17494.509459300723,120183.76554540396,120,1,Urban,27.35170991032471,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,59273.38783915316,7053.408158541961,132963.9614233959,60,0,Semiurban,34.501400199638184,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Not Graduate,Self-Employed,44062.09489059047,11306.812298418112,112091.8090250036,300,1,Rural,45.73847115533195,Rejected,Approved,Approved,Approved,Rejected
+Male,Yes,0,Not Graduate,Self-Employed,56845.0603353703,14923.259363154964,181748.14368062752,300,0,Urban,31.901922466691666,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Not Graduate,Salaried,47004.69546303466,24559.358223307623,123860.93917169144,240,1,Rural,36.6839221091816,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Salaried,57705.27117066202,5607.584593179932,155140.71215775344,120,0,Semiurban,30.4534800768445,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,84405.65792835434,25370.053243691586,151898.18641053175,360,1,Semiurban,41.098555883209976,Approved,Approved,Approved,Approved,Approved
+Male,Yes,3,Graduate,Salaried,78686.39822478547,2123.947163469389,120927.84568286216,360,1,Semiurban,51.305269627747606,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,60290.17998525308,16014.229642396578,102726.5830002671,60,1,Semiurban,32.615276374434,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Self-Employed,96248.97115993858,8707.878504705575,155761.99334860092,120,0,Semiurban,32.8711661937691,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Self-Employed,47061.26444588852,12662.759421482746,104005.09147769232,180,1,Semiurban,39.84551376920318,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Not Graduate,Salaried,60524.09505548071,15261.851491857984,131642.82144763845,240,1,Semiurban,43.15105164568895,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Self-Employed,58902.11998767428,8695.415458145224,116630.79728199358,180,1,Urban,28.025220725732414,Approved,Approved,Approved,Approved,Approved
+Female,Yes,3,Graduate,Self-Employed,35251.46723554855,18128.222367668463,132923.97924973475,120,1,Urban,42.084874128307725,Approved,Approved,Approved,Approved,Approved
+Female,Yes,3,Graduate,Self-Employed,77490.34148265046,7653.289063231406,202801.5185782857,120,0,Urban,38.52209098528839,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Graduate,Salaried,64145.34658797888,21763.57047674908,163081.2631790385,360,1,Urban,31.88341937170209,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,51393.81360090715,1080.167132029239,98698.237622238,120,0,Semiurban,25.49112928269077,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Graduate,Salaried,62227.45203680105,21357.265264405494,149775.91018116043,180,1,Urban,44.29354878984308,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Self-Employed,50343.448183861634,2497.8397410519883,85409.6273166442,360,0,Urban,32.44629464884645,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,30069.414898198414,30741.46786032409,122756.4964588244,120,1,Urban,34.23978912698804,Approved,Approved,Approved,Approved,Approved
+Female,Yes,3,Graduate,Salaried,50245.89254102511,10887.395695165167,154035.68633632234,360,0,Urban,43.88599573071436,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Salaried,75376.79351937794,12654.924648541091,157600.78889188898,240,0,Urban,37.26320188584856,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,3,Graduate,Self-Employed,74140.64719221569,16796.95381106207,165509.3258414352,240,1,Rural,21.0,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Not Graduate,Salaried,55146.02504349437,19445.919950731288,192342.68715899505,180,0,Semiurban,38.61070530912425,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,74422.70725091163,25331.89864363148,195816.44767192856,300,1,Urban,32.701530941346874,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,73627.24653150611,7251.978218644709,196641.94461811183,360,1,Rural,42.49139480276773,Approved,Approved,Approved,Approved,Approved
+Female,No,2,Not Graduate,Self-Employed,58728.52921627757,19301.429743153712,93183.18884220048,240,0,Rural,42.70004165167421,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,3,Graduate,Unemployed,26576.604550118696,27962.567097480016,90265.8265991724,60,0,Urban,29.594400286574984,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Salaried,42774.31597343473,21635.45618498435,78270.95695478255,120,1,Urban,33.605563413463,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,26664.731864216046,6750.393134087592,115148.42653175692,300,1,Rural,40.32452801389272,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,49418.9464530741,9162.778664373987,45646.53771452418,120,0,Urban,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,86626.78123976805,907.8420197548658,163679.7286630839,360,0,Rural,43.74874490881577,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,48525.99992122842,0.0,200647.14423348903,300,1,Semiurban,44.8116281944518,Approved,Approved,Approved,Approved,Approved
+Female,No,1,Not Graduate,Self-Employed,94493.93299522216,18044.922016801447,117414.79258908832,300,0,Rural,36.6294522315102,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,2,Graduate,Salaried,18259.459627958626,0.0,154468.03692981196,120,1,Urban,37.63539370339063,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Self-Employed,46456.76576975777,12114.248828458987,183534.3585363117,120,0,Urban,28.350163619987622,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,50731.64614375075,14412.795728953712,119424.20989808226,60,1,Semiurban,50.92380865856482,Approved,Approved,Approved,Approved,Approved
+Female,No,2,Graduate,Salaried,15000.0,9587.0090503776,212783.87628705503,180,0,Urban,25.358135110184502,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Graduate,Salaried,72233.52577681736,23544.0200112072,116992.6066331762,120,0,Semiurban,33.0419117884296,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,3,Graduate,Salaried,29143.935635142007,32699.13067655593,95117.83182106946,300,1,Urban,35.56791504721684,Approved,Approved,Approved,Approved,Approved
+Female,Yes,3,Graduate,Self-Employed,56084.294580628375,9006.44294947003,104839.81955522744,180,0,Rural,28.47578757037712,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,37564.97794288224,16860.684324705468,162486.27435267984,300,1,Semiurban,31.28920947433211,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Salaried,52509.316984994985,15217.130184848427,94361.79608394728,360,0,Semiurban,31.60398445052523,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Not Graduate,Salaried,77680.907927221,23727.8741446961,131371.88597145426,300,0,Rural,42.13222380630732,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,44964.17899809632,29950.303097358374,88881.85964978731,360,1,Rural,49.041393837399255,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Not Graduate,Salaried,48692.14059429197,12865.673029120757,75519.51938244986,360,1,Rural,35.68058099986367,Approved,Approved,Approved,Approved,Approved
+Female,Yes,3,Not Graduate,Salaried,68508.89728368344,10239.374422221332,187886.7057104952,300,0,Semiurban,50.93860108231853,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Not Graduate,Salaried,77826.07373739511,25179.570524293595,174635.77097307006,360,1,Semiurban,21.14086923745512,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Salaried,23366.355055879478,16756.0354980437,105450.72790232848,240,1,Rural,40.06735837611196,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Salaried,83468.84553264889,0.0,183428.13081685637,300,0,Semiurban,46.1339278169608,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,60290.17998525308,9447.195030946708,106651.3271783724,240,0,Urban,35.830041944176884,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Not Graduate,Salaried,69527.15538712438,29113.56861745625,204343.1744860918,120,1,Semiurban,42.66919204395772,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,48877.62506478439,24346.54707336624,177990.58809653803,180,1,Urban,28.8499689660966,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,89550.60162110523,10010.127440208882,233389.8966502257,120,1,Urban,40.43394807132023,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,83391.79984855547,24437.15505756044,104888.08986426168,300,1,Semiurban,35.43173672753899,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,15000.0,24724.439979180104,55706.769106789536,60,0,Urban,39.31966387650206,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Graduate,Salaried,77449.14656560289,24647.698943024458,169602.22519342529,360,1,Rural,22.93162937441608,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,24618.993925212024,23730.660663321,212653.18634644564,360,1,Rural,31.238464363492948,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Salaried,61939.919299854366,27334.060763526693,181138.4562613775,240,0,Urban,37.03584011400443,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,45641.62218504796,17078.605010670806,141658.01661530396,300,1,Urban,41.62368248605548,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Salaried,60290.17998525308,17808.911266011713,200857.38371896563,300,0,Semiurban,23.588009459121,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Self-Employed,75066.83242209065,5903.102115916656,107046.13418173716,300,0,Urban,28.42182521135523,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,39841.76609143588,12482.213260736207,105019.0671227105,300,0,Urban,40.522800400198335,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Not Graduate,Salaried,70091.63628954781,11901.550986359269,153583.20698754257,240,1,Urban,34.5771494234041,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,99913.34979567929,23314.98866931662,133261.33376475863,180,0,Urban,34.37972267973802,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Graduate,Unemployed,69155.45732303771,33076.308056706854,238164.9400149785,60,0,Urban,26.1541689961432,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,73430.62343458107,7944.62052721539,91213.27766665192,360,1,Semiurban,31.76776077775632,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Not Graduate,Salaried,74873.03551080347,27710.300994311405,83938.31311681542,180,1,Semiurban,47.281866724313794,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Unemployed,61350.36962820218,12709.189690782903,141491.3734299608,300,1,Semiurban,50.66158143445836,Approved,Approved,Approved,Approved,Approved
+Male,Yes,3,Graduate,Salaried,63592.44545263847,15167.008672675503,143692.92250613408,60,0,Urban,33.31681068118283,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,51770.1371087564,24944.14528207584,71906.07141377847,300,0,Urban,24.39344689498917,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Graduate,Self-Employed,80974.14252833127,14168.282280653806,117091.23629314482,300,1,Urban,35.475832668399754,Approved,Approved,Approved,Approved,Approved
+Male,Yes,3,Graduate,Salaried,39743.377593311525,36785.62173991662,180920.36078720677,300,1,Urban,42.29348898928373,Approved,Approved,Approved,Approved,Approved
+Female,No,3,Graduate,Salaried,63189.250136082585,4844.18620349455,112017.4119583311,180,0,Urban,23.339063553471902,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Not Graduate,Salaried,91720.33632290704,24198.7151595443,182805.81009301357,300,0,Urban,22.274630043308814,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Graduate,Salaried,65603.22317639213,19752.586047173118,82782.69975847242,300,0,Urban,50.02659290645541,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,70934.67136402758,14587.403473499397,226781.5489405516,360,0,Urban,29.860117841904604,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,21767.18898696486,30668.547072137862,203756.03744908783,120,0,Semiurban,34.26052773414083,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Self-Employed,47253.8450594241,25579.607138387924,166341.610474176,180,0,Rural,44.86720326645635,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,38089.61222308876,13728.00616017557,150860.97913652804,180,1,Urban,25.915767326415622,Approved,Approved,Approved,Approved,Approved
+Female,No,1,Not Graduate,Salaried,38167.49655681795,7315.644830965071,188071.53120304467,180,1,Urban,25.92750649328916,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,73451.47402405462,30758.758095019693,76339.66850623667,180,0,Urban,42.60165624635544,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,3,Graduate,Salaried,34473.91166923328,13914.72157435152,240732.45836615388,180,1,Semiurban,40.08402835772523,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Unemployed,49545.539589619206,26910.906831461914,140800.5669948518,300,0,Semiurban,40.499387479704495,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,79062.7326782649,21419.47129443701,151169.25625780906,120,0,Urban,40.02571689305696,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,3,Graduate,Self-Employed,41611.51531532394,6978.005919648208,130850.03927582712,360,0,Urban,40.00609021068651,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,96361.2384511565,30428.06773769682,111676.01135457151,180,1,Urban,39.78772944723002,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Self-Employed,38868.84714479494,12715.274561904596,148104.2660933615,360,0,Rural,33.329063240977746,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Graduate,Salaried,101508.01597290878,28460.99794514257,138346.14039745892,240,0,Urban,44.80536075825192,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,47080.71641750929,19853.5990755319,240839.66183311865,60,0,Urban,31.2249859262172,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Not Graduate,Self-Employed,76903.15942368643,28427.218613511854,207928.2746411161,300,0,Rural,27.548694027119787,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,43614.84280557005,19664.44596840261,197185.08171999207,240,0,Urban,37.01611267554798,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Graduate,Salaried,59202.11232496576,15328.633739802131,135745.2242085831,60,0,Semiurban,26.02350026420992,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,50741.20975949484,17509.51020712043,228479.20331405397,240,0,Urban,30.91301091246984,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,69637.32123436983,15030.601167385728,110468.80043635238,180,0,Urban,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,122258.20402087682,26792.631585792293,256505.21331604797,180,0,Semiurban,46.2076742218328,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Not Graduate,Salaried,51310.07545135369,6360.201509239218,101982.34739289431,180,1,Semiurban,32.36194262608577,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Not Graduate,Self-Employed,38277.47401637181,5586.185138607349,238075.09467460017,60,1,Rural,38.15281947871216,Rejected,Rejected,Rejected,Approved,Rejected
+Female,No,0,Graduate,Self-Employed,47524.6207860839,0.0,122658.07724026089,60,1,Urban,31.844686629418327,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Unemployed,52503.58384900805,5746.077423570439,142991.1035087328,60,1,Rural,31.31821010466118,Approved,Approved,Approved,Approved,Approved
+Male,Yes,3,Graduate,Salaried,72441.39980612097,13961.87515597033,204853.76532063136,60,1,Rural,48.46793972385846,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,47672.77183921045,11139.974243505609,132578.6024854203,60,0,Urban,42.734996435210654,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Not Graduate,Unemployed,86070.15863869518,15635.419045609377,105609.93098311732,180,0,Urban,36.783535964386914,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,25085.85134280696,9775.852716224908,61398.60857879788,120,0,Semiurban,21.594678658815702,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Graduate,Salaried,69242.06948526541,15845.269837843243,201353.51503220692,360,1,Rural,41.4947843301649,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Self-Employed,69723.69583123877,0.0,79578.83078969957,300,1,Semiurban,33.44243106382633,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Salaried,42384.9182079454,19728.150699278325,216681.92809299132,120,0,Urban,25.176903299252224,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,64410.82854027734,0.0,121490.32011509234,240,1,Semiurban,25.53496197286257,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,16458.699071142903,13820.189053926222,224122.20143773183,240,0,Semiurban,25.93088685487345,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Graduate,Self-Employed,45434.55595186774,16571.457837025344,93525.7211202298,300,0,Semiurban,34.43288025229297,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Not Graduate,Unemployed,60705.27103943457,2305.34733987187,259211.5300877451,60,0,Urban,32.838414378449656,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,2,Graduate,Self-Employed,74841.90744018614,12510.263447193249,71032.74189648699,300,0,Urban,37.52133578876512,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Not Graduate,Self-Employed,46760.35644406782,24982.1765597173,138732.59331434962,360,0,Urban,37.85516301832652,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,58379.08070556512,13179.595689143442,140525.02118039355,240,1,Semiurban,22.130759615187777,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Not Graduate,Salaried,59074.77565467315,28295.342439705244,100951.45407369624,120,1,Urban,39.23264770859297,Approved,Approved,Approved,Approved,Approved
+Female,No,1,Graduate,Salaried,48962.83708215106,12356.441667965331,108710.64373727466,240,0,Urban,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Graduate,Self-Employed,87849.11882966135,11666.199443923344,154244.41207633336,60,1,Urban,33.2090576722307,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,31505.036275730865,12248.785717449531,207875.9802904979,240,1,Urban,37.34045325708113,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,60290.17998525308,19330.63946741319,160004.70295641967,180,1,Urban,42.632031373119545,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Salaried,41012.02222336114,0.0,62964.96968098322,180,0,Rural,32.15075074452903,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,70272.00213139433,10685.44355440115,105703.25372674449,240,0,Urban,26.585433172459563,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Unemployed,59733.90729242729,14206.238599796878,129575.02409218968,180,0,Urban,21.17616781120035,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Not Graduate,Self-Employed,58331.24060419278,6626.192103175332,164806.67949428025,360,0,Urban,40.52881756918853,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Salaried,62265.40821075529,6977.281660654796,221909.7792604374,240,1,Semiurban,39.66882657808424,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Salaried,43062.98067749271,10084.555861930954,177143.186017911,360,1,Urban,45.25187301502846,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Unemployed,57900.64584872752,19288.111804330056,116751.67443400018,240,0,Semiurban,28.519979140465484,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Salaried,71124.6001880132,15974.34110297303,170910.75391330986,240,1,Urban,32.56155986154121,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,82508.69568829538,0.0,128828.17084103612,300,0,Urban,22.58238916040969,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,66441.64621533972,805.6680345499026,186853.5335308836,120,1,Urban,26.77571474103239,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,32145.29055666007,34635.52833543816,217947.49756335575,60,1,Urban,34.455825905566385,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Not Graduate,Salaried,68259.97824275595,15746.858426368855,102953.20236785572,60,1,Urban,42.94082420870322,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Not Graduate,Self-Employed,45831.86466179074,7040.2962614950175,272089.4292664885,240,1,Urban,34.44729692442402,Rejected,Approved,Rejected,Approved,Rejected
+Male,Yes,0,Not Graduate,Salaried,38493.75213901524,5051.436475324588,155119.10991738265,120,1,Urban,22.582299950241016,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,95363.38586119568,23255.570748695653,143243.49964621488,120,0,Urban,32.58438527556282,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Self-Employed,39201.88145748938,11123.701673367535,43567.543774074016,300,1,Urban,42.68369490544703,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Not Graduate,Salaried,75892.00765890423,37689.91611659453,122713.6979681903,360,0,Rural,34.89464187271996,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,74309.86193538971,35311.58713073231,96041.9091547754,300,0,Urban,23.14506519373485,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,3,Graduate,Unemployed,56114.61736042961,31129.781705930545,132466.33031707018,240,0,Urban,24.07706785405616,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Graduate,Salaried,40285.47907328913,4015.907820374474,177456.33377791825,120,1,Urban,21.0,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,36064.22707147377,0.0,209871.15999024536,120,1,Urban,41.1333071340984,Approved,Approved,Approved,Approved,Rejected
+Female,No,0,Graduate,Self-Employed,63295.216824730334,8699.515686516588,142375.01608450402,60,1,Urban,27.041171581445177,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,70667.18489410898,19847.34647968924,189186.56983764388,180,0,Semiurban,34.89443850430157,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Graduate,Salaried,91808.07137147278,21427.17152631484,204728.6645610284,240,1,Urban,51.50245857111824,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Salaried,40035.75482977189,8239.456334511951,69414.1467190573,360,1,Urban,37.1754556116597,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Salaried,67771.57209061929,0.0,235377.44446608805,180,0,Semiurban,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,80125.85618428882,9833.85801239892,93990.05992794104,120,1,Semiurban,35.8939496326083,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,50257.49232470608,12419.544843888383,208509.6167035281,60,1,Rural,41.29366927063378,Approved,Approved,Approved,Approved,Approved
+Male,No,2,Not Graduate,Self-Employed,71718.08402329298,25618.16645989732,209379.59090090063,300,1,Rural,32.96504888785518,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Self-Employed,52588.34475198435,24230.44827226762,153296.55542894502,180,0,Rural,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,60026.51377468815,7262.194211093422,240865.5409862804,360,1,Urban,41.66575301118224,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Self-Employed,82975.31400744207,7886.967730505206,173223.373486178,60,0,Rural,43.62466828201214,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,47088.5585592921,14329.89958274779,20000.0,300,0,Urban,28.33055672065714,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Not Graduate,Salaried,61431.32474438785,12842.128736717805,91849.85711082778,60,1,Rural,40.654366737526566,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,74661.08562931998,6966.395672343061,113517.105885294,360,1,Rural,32.26123118174121,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Not Graduate,Salaried,47248.24915848072,2865.366398470769,142470.8225812536,360,0,Urban,35.24238414872893,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,68275.98194902997,46176.81129208047,141818.31645712542,300,1,Rural,46.6197651701863,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,93468.8377124597,11240.717545286436,174279.69600220013,300,0,Urban,31.54377152605889,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,69783.74260295327,3867.051658853688,75553.88719647117,240,0,Urban,40.59178285969425,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,80636.8907893727,760.418878023931,177707.14632563744,240,1,Urban,40.343842874540194,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Salaried,138524.75412872655,35456.54547677154,179411.83972575294,360,1,Semiurban,35.14644914251151,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,55579.15072925899,31652.522339446958,159293.8941811133,120,0,Urban,28.82428825606058,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Salaried,82077.54686632515,544.818522546766,126737.72854154596,300,1,Urban,40.17786689527536,Approved,Approved,Approved,Approved,Approved
+Female,No,3,Graduate,Salaried,72552.12595123662,14957.98084608844,53949.3430588372,120,0,Urban,37.58221347588303,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,3,Graduate,Salaried,67028.96415083166,7925.604551878121,135105.23276282346,120,1,Urban,26.016560194568747,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Self-Employed,76403.16373510969,0.0,52581.07466339243,360,0,Semiurban,46.77650245302833,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,41202.40427345289,10387.329495016927,90331.059377809,120,0,Semiurban,36.938108965015765,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Graduate,Salaried,38582.15003877775,0.0,144772.43057157367,180,1,Urban,33.53816943837192,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Salaried,43704.87994352904,23898.569517854947,126027.02945247709,180,0,Semiurban,40.00471614956063,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,3,Graduate,Salaried,82531.30059095514,11555.227912475471,81689.42045488869,300,0,Urban,42.56072119877815,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Not Graduate,Salaried,38192.01845114308,14411.671458684776,207658.48492274224,300,1,Semiurban,36.04481567819572,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,52969.73031917383,27888.63425206302,126365.3861138214,360,1,Semiurban,42.14242056632071,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Salaried,57860.5706028304,8439.65241759345,164264.09755837472,180,0,Rural,37.48385021226003,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Not Graduate,Salaried,69146.48562173531,0.0,80612.34594992816,300,0,Semiurban,48.23173935963659,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Salaried,68543.8872374337,11733.524368113884,206852.9430022761,240,0,Urban,28.77186300848713,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Self-Employed,65739.11708603418,6544.478236453862,178688.38805722923,300,1,Semiurban,27.459921466831965,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,64281.87488260408,8262.098943405235,163043.30873609878,360,1,Urban,38.268642906417575,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Not Graduate,Salaried,116293.08888945106,17096.86063574488,151967.78774970977,300,0,Semiurban,32.659173192965945,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,27960.68376205663,21072.89015101693,137614.64007827514,180,1,Semiurban,41.85563355145747,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,69746.1047408999,14366.967772186632,140902.72808287907,360,0,Urban,33.941359604986765,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Graduate,Self-Employed,51205.3788345165,662.699751897715,134845.36401541368,180,1,Rural,29.787066918549485,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Salaried,85062.65649536486,25260.87440960004,142555.86019895584,120,1,Semiurban,28.49508592605605,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Not Graduate,Salaried,60977.20140651408,0.0,187352.94139120617,300,0,Urban,44.90760719348123,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Graduate,Salaried,54821.900525918456,13039.067893230622,190199.32479452516,180,1,Rural,36.24169665095253,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,47991.5286852259,36857.30616722575,138306.0198343316,240,0,Rural,50.986695834642966,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,47049.16388729682,24669.56645344817,196096.8300642678,180,0,Rural,41.85484783704561,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,62817.72493822408,27608.495199993096,181894.91581299625,360,0,Urban,35.81118231410466,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Self-Employed,66929.76951795985,929.128052159831,151967.78774970977,180,0,Semiurban,38.7765372105774,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Not Graduate,Self-Employed,91310.4805846868,14327.225350864655,76066.32018448514,240,0,Urban,42.97193859884943,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Graduate,Self-Employed,46764.27070463224,7440.492933080795,200246.51470339412,360,1,Semiurban,52.40693202228495,Approved,Approved,Approved,Approved,Rejected
+Male,No,0,Graduate,Self-Employed,42107.85395560992,1951.8310956705063,161135.80313004824,180,0,Urban,21.49196418894988,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,76544.72215314847,14535.03418873442,143796.13869484802,300,0,Semiurban,29.598401052549804,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,38255.081222743946,3761.2159487440586,225404.14250720103,300,0,Semiurban,46.99854344976577,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,80287.4013003626,4720.762349892611,197018.4844311649,300,1,Semiurban,39.71051283810803,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,47177.71479550711,1748.4284480223814,168991.67275185426,240,1,Rural,36.63571481517202,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,33110.98977931446,19423.168681644853,196960.1425831024,180,0,Semiurban,35.84255361699454,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,64873.744229838245,13863.333109185643,133618.32813450196,60,1,Urban,31.342052867951743,Approved,Approved,Approved,Approved,Approved
+Female,No,1,Not Graduate,Salaried,64356.04679497452,21756.644532569764,135632.05629251827,300,0,Semiurban,31.652976519176644,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,45030.26926886893,8198.265236520492,142305.11130071824,60,0,Rural,48.22977952839551,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,87726.98794525687,25440.2512944238,65725.38035657113,120,0,Urban,31.60041425637924,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,1,Graduate,Salaried,55687.80842863955,4268.097259329506,49539.23279872192,180,0,Urban,39.06755928406787,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Graduate,Salaried,57398.7941289276,18699.256130043905,157131.06963344413,180,0,Urban,38.43585709103185,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Graduate,Salaried,58132.26282200104,19006.41638339837,178243.20660779794,120,0,Urban,41.25710216819039,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Self-Employed,46819.2145022271,13170.984325760732,233832.540138068,300,0,Urban,33.30965203750031,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,66639.6066113803,7859.348820178212,197327.56807117368,240,0,Urban,31.31046696470297,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Graduate,Salaried,60104.87399436366,11343.2291746948,139989.1666754172,240,1,Semiurban,37.87311500947642,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Salaried,82791.11072050939,22700.501089175857,65028.52401962409,300,1,Rural,36.34711284660822,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Self-Employed,92311.65647096463,12612.473979365655,105969.67701091754,180,1,Rural,50.054788479158255,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,53895.50591290665,27434.28278102925,170197.02080341522,300,1,Urban,40.85138690391735,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Salaried,74187.05028910635,6603.916279593279,189495.38734269465,60,1,Urban,21.381811763280652,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Salaried,39360.89515811131,30991.23240836734,104582.93741460076,240,1,Semiurban,42.47868743648195,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Not Graduate,Self-Employed,76793.27728862378,22172.635437832152,171229.25480235726,120,0,Semiurban,31.53144215378543,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,54409.85073406933,32053.62356513084,182795.95698294183,300,0,Rural,39.56748656766168,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Salaried,42864.55812346414,8097.237667627954,88152.33707785774,300,1,Semiurban,29.30041280816605,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Salaried,59619.67584194622,0.0,196217.86840130028,300,0,Semiurban,34.258005955502895,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Graduate,Salaried,42676.50303570998,15697.042694292802,223171.78271304973,180,1,Semiurban,40.81690600840632,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,58627.31907829063,29794.81761860873,136859.15883514704,360,0,Urban,32.339113691529754,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Graduate,Salaried,47234.34546943012,22531.89949732549,163546.06713537205,180,1,Rural,39.2066966713349,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,46161.83860237511,23981.173241223478,101291.6285913889,120,0,Rural,29.423485834846176,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,82487.06719741006,0.0,111870.9285251476,60,1,Urban,27.475659781113368,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,77892.94375147745,8521.277103534787,132058.68145282252,360,0,Rural,54.24788324663787,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Unemployed,53397.59812067099,19283.52913771449,149993.4156886531,180,0,Semiurban,35.11131697337874,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,63360.30681065057,30407.523765167723,159346.35262772487,360,0,Urban,34.27152858742326,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,67331.96492193696,7339.547975996002,110399.82129523778,180,1,Rural,37.18968970340554,Approved,Approved,Approved,Approved,Approved
+Female,Yes,3,Graduate,Salaried,34419.38527560428,28006.254010559587,242940.13177902577,180,1,Semiurban,44.26405800190551,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,59219.60961244912,15195.458447981817,146253.12141381382,240,0,Urban,23.272266389245612,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,69353.86343530867,39187.77779313464,110771.65036987384,60,1,Urban,29.84117537200263,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Self-Employed,52562.84235442669,16155.96738679908,139101.58075196354,120,1,Rural,35.04556571000838,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Not Graduate,Self-Employed,60312.36667899206,17469.06063416612,270917.7876786225,60,0,Urban,37.51519469866364,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Not Graduate,Salaried,67869.70770843499,22769.31692354829,105666.74826578128,360,0,Rural,51.00424078942359,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,1,Graduate,Self-Employed,39255.07691347087,24972.65567658873,195963.05458406455,180,0,Rural,45.67172413748539,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,36383.743693823104,23790.141545570077,157349.61421442777,300,1,Urban,43.21738289263442,Approved,Approved,Approved,Approved,Approved
+Male,No,2,Graduate,Salaried,76670.5792321785,7629.706388473029,154844.89380171572,180,1,Rural,35.68777933555326,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,87497.5283829637,9909.061946884303,152781.50618828944,240,1,Urban,40.45809447585289,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,43430.05950439508,31646.41821966275,269650.6147383393,120,0,Urban,41.28612999162153,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Graduate,Self-Employed,73904.05800167998,0.0,92971.07552557228,360,0,Urban,33.847577124134475,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Not Graduate,Self-Employed,58595.59276964767,21325.827996421973,119192.5935553686,120,1,Semiurban,38.80119950293414,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Unemployed,59629.7372801522,36458.249250764886,125189.70621292463,180,0,Urban,24.737033996722275,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Not Graduate,Unemployed,34008.37526144805,35520.73311421935,168745.3843150388,120,0,Rural,37.31572459936969,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,54226.82722159723,0.0,152346.8149207614,120,0,Semiurban,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Graduate,Salaried,31850.724512468896,27727.147339712646,151967.78774970977,300,0,Urban,32.64550949307986,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Not Graduate,Salaried,85795.05508165491,8832.246384802922,187523.49309675477,240,0,Rural,29.282784089226105,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Graduate,Salaried,19215.356444797988,0.0,226900.8140930817,180,1,Semiurban,41.82363634553101,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Self-Employed,33595.335859587154,0.0,216773.69489253272,240,1,Urban,31.501625302850808,Rejected,Approved,Approved,Approved,Approved
+Female,Yes,3,Not Graduate,Salaried,53518.6364958206,0.0,115421.92986531132,120,0,Semiurban,40.312552593231885,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Not Graduate,Salaried,58103.51537438256,13498.521679825611,221581.7993468985,360,0,Rural,49.44230787631378,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,58861.08752557865,23598.33561467458,102923.30398661282,300,1,Urban,55.80538991376653,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Self-Employed,34869.86211441488,5124.770375730053,191961.2572334395,360,0,Urban,40.40220160133128,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Not Graduate,Salaried,32946.59428312931,17569.974455858304,160875.67479693927,240,0,Urban,39.13626142285161,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,62284.5529732408,25483.99887813541,144320.90658846058,60,0,Urban,32.11092431626349,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,1,Graduate,Salaried,96932.73992095332,0.0,90707.38353805651,300,0,Urban,41.20846731227542,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,79155.8322894581,21992.124386719865,183841.88270555035,120,1,Semiurban,23.227369395096662,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Salaried,60313.64472943249,7806.783131918263,141070.88652428874,60,1,Urban,31.605716637494105,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Salaried,78991.89142728977,13129.424835263371,120669.21322201236,360,1,Rural,44.38500221947,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Self-Employed,40597.51479240713,36655.214522065566,129138.25823808428,360,1,Urban,34.60371897746918,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,16568.571904791046,23353.33435364835,71511.16576405619,240,0,Semiurban,45.12947948394295,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Not Graduate,Self-Employed,56500.80486609183,10433.023849767536,122804.49732433712,180,0,Rural,30.51540780852313,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Self-Employed,76992.04194042049,19362.35704801055,230099.63273067065,120,0,Semiurban,22.4919658678075,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Not Graduate,Salaried,80619.99044991902,18412.158424920333,141583.11828814045,120,0,Semiurban,35.590432034132604,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Not Graduate,Salaried,40353.92839245371,5027.350420315846,137685.49286956,180,0,Rural,43.89135619690902,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,25155.5661472945,7257.300775959453,191463.68432832332,240,1,Semiurban,24.853900544120847,Approved,Approved,Approved,Approved,Approved
+Male,Yes,3,Graduate,Salaried,21839.95725753385,12835.812883616289,85631.07034323273,240,0,Semiurban,36.88885412934581,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,60956.50639569366,15779.372965582095,74453.7719091503,60,1,Urban,41.79766484837175,Approved,Approved,Approved,Approved,Approved
+Male,Yes,3,Graduate,Self-Employed,67668.70062807288,23109.137726156965,154891.32459261338,300,0,Semiurban,51.99589362014108,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,47371.259450336336,15283.202636777642,177149.26011955526,360,1,Urban,41.138780556482665,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Self-Employed,47537.18947150471,3795.820810636107,209456.4890726733,300,0,Urban,44.80515644759832,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,64676.960515791965,15490.947313056717,102628.85524907704,240,1,Semiurban,31.849127854310968,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,84674.48556672386,4269.086716373846,262980.1013871239,240,1,Urban,37.57582745499462,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Self-Employed,86578.6663907082,3195.395147679179,77730.0081609621,120,0,Urban,38.26551172721787,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,66835.11951554319,14756.014327638431,133563.75935168544,60,0,Rural,42.24588914825353,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,42483.1518700978,0.0,226639.19423840527,360,0,Urban,42.105885774687465,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,56253.41963187251,8515.307999808625,126190.04198005064,180,0,Rural,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,75998.838038841,16177.07418460958,201072.9052007688,60,0,Rural,32.84350747618685,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,3,Graduate,Salaried,52046.40612770792,4106.573622878937,191297.61044629727,120,1,Semiurban,30.456424775237792,Approved,Approved,Approved,Approved,Approved
+Male,Yes,3,Graduate,Self-Employed,40189.27349738623,26718.101432738447,143219.93800495585,120,1,Urban,37.45727242823365,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Not Graduate,Self-Employed,42614.26026022712,4614.59142964244,200066.3067399796,300,1,Semiurban,39.90678212937519,Approved,Rejected,Rejected,Approved,Rejected
+Female,Yes,2,Graduate,Salaried,44182.01236664894,30246.38596482756,143632.1165939444,60,0,Semiurban,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Not Graduate,Salaried,44956.87188818834,8621.91307140064,123447.04148106622,60,1,Semiurban,30.259251101358533,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,38578.92640701903,14136.621417532731,195411.12620458644,120,1,Rural,38.04494839135735,Approved,Approved,Approved,Approved,Approved
+Male,No,2,Graduate,Self-Employed,79278.13868151724,0.0,137784.14806801756,120,1,Urban,29.67970023102918,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Not Graduate,Salaried,65221.105443597786,15874.737536807392,119905.14195336933,120,1,Urban,27.145528679697293,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,81079.71542365753,11474.5375726338,179224.4394323731,360,0,Urban,28.9928410905864,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,70140.40544270714,9321.921578158945,257048.5148165177,180,0,Semiurban,32.10361502739926,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,49509.59467440453,22151.743901280584,184377.53597962472,180,0,Semiurban,43.37243334448362,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,72164.92383369937,15445.696108892716,238532.09362313367,60,0,Urban,40.84829893597004,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,46427.138774117935,22654.37494375016,109214.6975950328,300,1,Semiurban,32.05317079564384,Approved,Approved,Approved,Approved,Approved
+Female,No,2,Graduate,Salaried,63308.073205994086,20918.01191145016,226942.3645234672,120,0,Urban,22.884988873082698,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,39704.86538614266,8568.166579729696,49249.57802464547,120,0,Rural,32.297088150952064,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Graduate,Salaried,22584.161579482883,17183.889875441742,66401.37641037241,180,1,Rural,37.04727576443712,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Not Graduate,Salaried,45212.57185081927,18188.08339628256,197870.4922616095,240,1,Semiurban,38.181333066220205,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,59614.79240531211,19187.045782923684,195055.5890531086,360,0,Urban,33.62191705994822,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,75190.29774972216,20910.905313252217,132289.51191672756,240,1,Rural,46.61628444103273,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Self-Employed,61396.04169980038,2908.01288760394,163665.56247925822,300,0,Semiurban,37.41859080724908,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,43113.51925633858,9980.080398187954,83387.77066182773,240,0,Rural,37.74177209118803,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,29288.557535857883,28801.389388685147,119717.21832446838,360,1,Urban,25.66756697538565,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,35446.40071087886,33752.25388483389,186492.1517557492,60,1,Urban,41.51691621518957,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,15000.0,33311.77135565887,228272.7329979556,180,0,Urban,37.754123180619565,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,53446.75706804464,6288.069699923693,134414.62037663927,180,1,Urban,21.0,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,65599.3725263964,2738.2064218731666,73570.60088681665,360,1,Rural,33.72529188963152,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Unemployed,59611.60788224535,10958.428405206972,225564.15620553712,240,1,Urban,34.377360208778384,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,38931.68873652688,13506.385043503587,190927.4358219999,360,1,Rural,21.04077428007179,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Salaried,86924.51512405496,6699.295048707631,179325.7578809,240,1,Rural,36.79551562564762,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Salaried,20414.003792484247,28106.059128134635,195133.9071349624,300,1,Rural,29.70405807395172,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,40032.91918522418,0.0,120034.86056881372,60,1,Urban,21.0,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Self-Employed,65711.08149715314,31370.824079927424,168006.54756387812,180,0,Urban,41.84380784964752,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Salaried,83771.93646174016,2333.680048933904,137989.55644987398,180,1,Urban,25.95448702839016,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Not Graduate,Self-Employed,70619.5132392818,12928.383109059598,166328.15079315274,60,1,Urban,37.63292182398462,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,49764.728841153934,15765.180622437114,207575.7572966501,180,0,Urban,24.267552492887773,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,53217.55441459922,14237.609826794023,250545.1517706717,120,0,Urban,26.9310368189308,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,46999.948383530806,17838.445673027367,187836.3501426714,360,1,Semiurban,39.23654096990965,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Not Graduate,Salaried,32018.43143631049,5873.212393041329,138661.96016749277,180,0,Semiurban,41.26524432326541,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,2,Graduate,Salaried,15235.37533350056,0.0,158300.94239372862,180,1,Rural,35.41747321084293,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,51413.9555096548,12722.290208763654,118163.47204459716,360,1,Urban,21.088672585904213,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,86572.81656496463,28978.443070314985,97092.45037646568,60,1,Urban,45.70672422341384,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Self-Employed,79925.3363889428,22318.98069234381,150349.24581279693,360,0,Urban,27.18634975981133,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,1,Not Graduate,Salaried,62901.27491918764,2548.4942403991445,151514.1818276482,360,1,Urban,30.42813335971518,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Salaried,46852.54892010551,1875.1130966368764,120228.7807378492,60,1,Semiurban,28.257795850421516,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Salaried,37902.74413874959,0.0,186784.03818798668,300,1,Rural,37.60952126642686,Approved,Approved,Approved,Approved,Approved
+Male,No,3,Graduate,Salaried,63285.89530741138,1675.5021900179509,228198.0668429852,300,1,Semiurban,47.82266629989693,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,53487.77895702993,27450.410082232564,139117.2439430942,120,1,Semiurban,34.912298064523554,Approved,Approved,Approved,Approved,Approved
+Male,No,3,Graduate,Salaried,81979.66714883929,2741.077365600542,119194.9923380358,240,0,Urban,29.013663262510683,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,56812.75535708187,10033.489478717533,165661.91245003557,300,0,Semiurban,27.335555179244366,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Graduate,Salaried,68173.05622961342,9072.971770428936,151967.78774970977,120,1,Urban,44.253559103987726,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Self-Employed,35351.37521672,21259.320959729022,173039.44241307006,240,1,Rural,39.63378252062007,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,40811.21526553041,19512.260161360988,131361.21027676234,60,1,Rural,38.60108507333458,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Not Graduate,Salaried,60290.17998525308,22271.712595339493,137016.10182462353,120,0,Urban,42.17081498465482,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,2,Graduate,Unemployed,61045.169809949664,0.0,204169.6071791676,300,1,Urban,39.144689783946745,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Salaried,60648.14026680272,20382.11605492257,106461.68117796308,240,1,Urban,28.33790826459352,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Salaried,87112.75717609902,19217.16933003097,132656.80060376946,240,1,Semiurban,60.34591990050089,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,42969.20040441363,18800.67440573832,134861.2727437231,60,1,Urban,44.591865220556215,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,37507.15816324262,14016.90152545624,113992.30114892166,120,0,Urban,39.03878385321218,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Graduate,Salaried,62087.11875046426,1503.9474428807207,166989.1511069615,60,1,Semiurban,41.54613711497564,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Not Graduate,Self-Employed,76845.94654027806,12968.31471015321,69142.41427799783,360,0,Urban,36.492272484803,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Graduate,Self-Employed,75876.3693428763,20010.90009308772,20000.0,180,1,Urban,55.676839477292006,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Not Graduate,Self-Employed,72315.42299542284,14173.022549816013,128324.40893982332,120,0,Urban,43.32299769437631,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,38161.32199209374,11440.650829130293,160726.6459443208,60,1,Rural,31.16405489902648,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Not Graduate,Salaried,38157.16813142534,16829.14563620256,251802.1416420056,360,1,Urban,36.61364641141576,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Self-Employed,63693.60611729817,0.0,138592.43253558828,360,0,Semiurban,33.81131365908769,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,3,Graduate,Self-Employed,73366.80977436161,5219.769764774317,223837.18353941452,120,1,Rural,44.04712108861882,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,64640.99874715273,15756.73540613386,192501.8197594785,240,1,Urban,33.71042654794328,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Self-Employed,56392.16636475184,14981.712411558996,140736.70425348208,360,1,Urban,32.400614494731336,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Salaried,44951.2952529393,11224.688514401749,181607.58148453865,300,1,Semiurban,31.842053807970466,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,94962.74138241672,24177.721505515,203779.7454099165,300,1,Rural,35.96824824181808,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,60175.67309796296,13663.722702732288,149166.79333510282,240,1,Semiurban,36.27250241577577,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Self-Employed,39920.852558370025,16686.513676101957,94142.91193976936,120,0,Rural,31.16322281217297,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,78357.23894109552,11421.72066558733,85141.78518171392,60,0,Urban,39.8329332782343,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Graduate,Salaried,71441.14883428288,23304.98133985952,127983.71576619048,360,0,Rural,30.129317477169995,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Self-Employed,57208.207436896526,12022.0384377604,78676.80442881274,60,1,Urban,46.81374172484517,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,51411.889177494944,15650.2463118878,223034.01660645683,360,1,Urban,33.020364020930074,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Self-Employed,23640.415492256907,21972.38046390313,109289.7661307312,240,1,Semiurban,41.2956001556571,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Graduate,Salaried,61645.67978550848,14976.31083867192,93582.43312446112,120,0,Semiurban,37.31572993840317,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Not Graduate,Self-Employed,49752.51518646613,8198.4763424818,157991.76759540488,300,1,Rural,37.11876669413886,Rejected,Approved,Approved,Approved,Rejected
+Male,Yes,1,Graduate,Self-Employed,69041.35676519343,688.8585722874504,176243.24958625645,240,0,Semiurban,31.341665368870444,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Self-Employed,55259.760599747446,603.9186920117263,103147.11617669332,120,1,Semiurban,42.553567216032526,Approved,Approved,Approved,Approved,Rejected
+Male,Yes,1,Not Graduate,Salaried,68438.41508470569,13154.485578140548,210808.2888391127,180,1,Rural,34.479882620315415,Approved,Approved,Approved,Approved,Approved
+Male,No,2,Graduate,Salaried,43086.53791011774,0.0,49513.33165656413,240,0,Rural,47.80297291261715,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,78078.6968217239,13980.13345406322,211614.1914755416,240,0,Urban,33.4768841447164,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Not Graduate,Salaried,19497.148266847857,8685.974444334417,265083.7426025387,60,1,Urban,22.61593263732697,Approved,Rejected,Approved,Approved,Approved
+Male,Yes,3,Not Graduate,Self-Employed,48718.42738526543,1988.907336086548,216130.8920630386,120,0,Semiurban,37.50115496445972,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,71757.1177627547,9389.49147977732,184132.6253646294,300,1,Rural,40.61764879276591,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Salaried,70114.70864945598,17536.835542980967,62914.16900669479,360,0,Urban,38.260062033176176,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Not Graduate,Self-Employed,15000.0,27914.688890653637,122297.780795596,180,1,Urban,34.76312672257218,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,32966.30788767333,7336.774752185737,259581.9127527493,120,0,Rural,24.839790517625037,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,49542.79945693464,14877.015506919424,76604.09111805997,120,0,Semiurban,27.334891769422928,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,66218.15131196009,42799.63624223556,117617.36218109772,180,0,Semiurban,35.776769762362264,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Salaried,22963.145368506823,28610.067047697736,191207.61817278192,240,1,Semiurban,37.15945830686178,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,81774.97239408371,7092.290809146463,185347.75049602712,60,1,Semiurban,29.46286383974138,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Self-Employed,85086.76721514679,20735.58836877425,169727.2017158337,300,1,Urban,37.18071045417997,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,68172.14615403535,19713.91262764991,196108.67282535436,300,1,Semiurban,40.64528898694841,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Not Graduate,Salaried,60909.82952661504,0.0,93369.6354739373,180,0,Rural,32.09188748087185,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,27092.025060862165,1605.1063347134111,181595.01695789065,180,0,Semiurban,37.98598652328488,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Self-Employed,71808.44122502927,11174.161572775663,44699.68993084332,360,0,Semiurban,30.129773413533258,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Graduate,Salaried,73189.02482227223,13998.272312132434,179655.26996788697,360,0,Urban,30.409489535677928,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Not Graduate,Unemployed,63961.6952153571,13886.811512021994,173660.85329059916,60,1,Urban,54.82404861127611,Approved,Approved,Approved,Approved,Rejected
+Female,Yes,1,Not Graduate,Salaried,55502.93888410296,14237.218482604174,137947.2892703018,60,1,Semiurban,41.742589992458335,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,79653.66285539883,0.0,130614.15667542162,120,1,Urban,48.95452199890453,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Self-Employed,59944.27778666197,24937.40262867957,253041.32819513296,300,0,Semiurban,47.32926519404836,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Unemployed,43316.30302534753,11501.146508769967,183238.1544862181,240,1,Urban,32.279950024772155,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Not Graduate,Salaried,59287.17035405033,1007.7174077536874,142765.71196288284,120,0,Urban,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,77153.19246404039,1462.4532529024143,31548.78442093743,360,0,Semiurban,47.92071881540936,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,1,Graduate,Self-Employed,61289.488296202406,19746.33485566792,178262.3561987365,120,0,Semiurban,29.47587389483475,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Self-Employed,60911.277622837966,11124.1910874443,159652.54014790573,180,0,Urban,27.21619464195897,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,95695.5007837019,5769.276036844225,215288.82891437603,300,1,Semiurban,36.64300445310952,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Self-Employed,54853.99998764421,5071.312946213018,205607.45314032992,180,0,Urban,36.81613446586203,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Unemployed,58678.40402705367,30404.412397766733,163504.2205673882,180,0,Urban,45.38561720716025,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,3,Not Graduate,Salaried,93678.55382915738,22663.884765723997,105183.33335140022,120,0,Urban,31.24961526830752,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Not Graduate,Salaried,27136.223776916653,9412.004279376592,159430.61709875058,360,0,Semiurban,44.70408788616432,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Graduate,Salaried,61445.57930768578,9168.342827440436,176413.4969457553,300,1,Semiurban,27.7087913541979,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Not Graduate,Self-Employed,28105.938654664093,4242.633515583886,195194.57003180007,300,1,Urban,43.15748914715493,Approved,Approved,Rejected,Approved,Approved
+Male,Yes,1,Graduate,Salaried,15000.0,7652.5678652729075,140069.89223232577,120,0,Rural,51.07788279747902,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,2,Not Graduate,Salaried,62057.17155864668,20251.693132621684,169564.2478560437,180,1,Rural,36.67655690182868,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,69644.97905361315,19583.890099570683,157073.9476467337,360,0,Semiurban,25.34786607174665,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,47012.70360772238,89.20076388526468,114700.74172505448,180,1,Semiurban,34.57629153512282,Approved,Approved,Approved,Approved,Approved
+Male,No,2,Graduate,Salaried,55606.6109529808,0.0,152101.95184986154,360,0,Rural,42.77174601398613,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,3,Graduate,Salaried,95223.76249734747,17201.89314205133,20000.0,120,0,Semiurban,36.79550207928553,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Graduate,Salaried,88410.08574542127,3609.384923836489,189486.6062316004,60,1,Urban,38.98318968206243,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Unemployed,61997.73908818426,4490.588338110396,145870.4837291744,240,1,Rural,39.38545074566407,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,60389.16511037766,8239.292847063905,134977.8595586224,180,1,Semiurban,27.826499715868223,Approved,Approved,Approved,Approved,Approved
+Male,No,3,Not Graduate,Salaried,31873.650726563323,11138.872239138584,265384.4113867725,300,1,Semiurban,30.307768460754097,Rejected,Approved,Rejected,Approved,Approved
+Female,Yes,0,Graduate,Salaried,15000.0,14821.378451122666,131514.16576203535,180,0,Semiurban,30.620408759173763,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Not Graduate,Salaried,83812.92549572683,5903.195606875246,141232.09128025794,360,1,Urban,45.762777845745546,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Self-Employed,60674.38109802106,9538.338957819804,136608.02837158443,120,1,Semiurban,29.92253033725936,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Self-Employed,60760.069563364006,18104.727541807515,190261.99289522035,180,1,Urban,24.382159570609204,Approved,Approved,Approved,Approved,Approved
+Female,No,1,Graduate,Salaried,66934.1995520984,20558.260275751272,20000.0,360,1,Urban,34.01921333791364,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,57873.2599493737,8867.881075240035,187914.11930589605,120,0,Rural,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,33823.59201761776,5493.093065847448,201394.1945716705,240,1,Semiurban,38.6190060471,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Not Graduate,Self-Employed,58642.57236601036,12453.920139861164,192864.5752061508,300,0,Urban,23.36661244701721,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Salaried,18012.874711619486,14026.540311072671,222350.230879253,60,0,Urban,40.4490439808335,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Not Graduate,Salaried,46663.02566096873,5781.763436797863,105202.64982056106,120,0,Urban,44.64269814712021,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,3,Graduate,Salaried,58677.347707483554,0.0,131928.29018248437,120,1,Urban,31.841469283422903,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,48809.07429421062,14685.28629796316,132919.0766614842,300,0,Rural,46.340238477643325,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,1,Not Graduate,Salaried,69009.9144755607,18710.53738215363,208047.6345371281,180,1,Urban,36.641860482832726,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Salaried,71771.06539541439,24465.770035733865,104119.2005446834,120,1,Urban,33.07522649406406,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Not Graduate,Self-Employed,66881.07843126933,27724.833308487592,178148.95909524278,300,1,Semiurban,27.71946365363228,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Not Graduate,Unemployed,29942.587826352214,12163.137790728271,158477.0205109143,60,1,Urban,25.12336360362076,Approved,Approved,Approved,Approved,Approved
+Female,No,3,Graduate,Unemployed,78643.83128520769,3370.6101314708703,147174.6937670396,300,1,Urban,38.57590008697117,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Self-Employed,49671.407122248565,15524.57386889444,33202.31905992821,360,1,Semiurban,31.547228967346317,Approved,Approved,Approved,Approved,Rejected
+Male,Yes,0,Not Graduate,Salaried,48889.06441026267,13164.596779835343,129006.29188578212,60,0,Semiurban,41.540415418276034,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Self-Employed,67891.5997096844,20855.21532856868,133679.11869259525,240,1,Urban,40.48532710074554,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,77898.48753888882,10930.256336266288,74792.57345260105,180,1,Rural,43.3900402022128,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,38897.84649039101,5798.477685423142,137543.94982556405,240,0,Semiurban,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Graduate,Salaried,71705.98873032676,20790.763008755028,116350.63904173716,240,0,Urban,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,53698.26537611783,7030.133311861226,139662.27982853644,120,1,Semiurban,40.91203956312876,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Salaried,67836.08010805093,12689.404631591016,112644.86231664669,300,1,Urban,42.83816826660024,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Self-Employed,53442.10566974164,2068.777495950295,110856.67448512543,300,0,Semiurban,39.72894558605812,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,3,Not Graduate,Self-Employed,61017.75403712036,7658.381338789859,121666.470351928,240,1,Semiurban,36.29102150263113,Approved,Rejected,Approved,Approved,Approved
+Female,No,1,Not Graduate,Unemployed,54098.20171524187,22099.327481472374,74569.5272810145,240,1,Urban,34.754507314557145,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,74023.45484621797,28530.691601664075,142775.60792777853,300,1,Urban,21.263761431722283,Approved,Approved,Approved,Approved,Approved
+Male,No,2,Graduate,Salaried,49815.73274801731,17239.949689010486,175293.2179058078,180,1,Urban,43.7591811962089,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,20621.53715167833,25467.12713775764,106999.87624388492,60,0,Urban,42.01424691026984,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Self-Employed,57730.38708235718,0.0,116430.97781775235,60,1,Urban,32.74468664199154,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Salaried,48603.34143522482,5233.796841364439,124917.66606017711,60,0,Rural,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,48665.89783889894,13271.866481065936,89501.7485666412,180,1,Urban,37.37165730540852,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Not Graduate,Self-Employed,68790.02461240452,0.0,94030.45601270453,120,0,Semiurban,23.406916154689476,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Not Graduate,Salaried,97110.06629588526,4703.890289105993,156634.23095665383,120,0,Semiurban,21.55438348011908,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,62730.70662165475,11548.9590318081,99057.8765312674,120,1,Semiurban,27.110356695271317,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Salaried,70300.7053441732,11005.34509527147,191647.2721412521,120,1,Urban,23.60147518695961,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,76695.02652649765,21067.621502064078,189173.40531044587,240,0,Semiurban,26.493145854915653,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Graduate,Salaried,65566.9726928934,806.1564420395935,149826.1395149032,300,1,Urban,36.17524464472043,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Salaried,43038.68803938983,12152.044433525669,164746.7367555068,180,1,Rural,38.74244822892869,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Salaried,32603.940408418443,31875.48055236793,158470.1537456035,60,1,Semiurban,30.441707970413272,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,39403.7630291631,2343.6355491018894,172600.2684291224,120,0,Urban,24.863465395090746,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,66617.02609231156,18286.44025804809,111892.076848689,240,1,Rural,37.87634612507435,Approved,Approved,Approved,Approved,Approved
+Female,Yes,2,Not Graduate,Salaried,47288.84317191193,18307.83806538236,184180.91559681663,60,0,Urban,29.88142005535066,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Not Graduate,Salaried,87869.09055048863,10565.705817649645,151967.78774970977,240,0,Semiurban,34.15666571277745,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Self-Employed,54873.18643255016,11890.285335139277,221501.51944606844,240,0,Semiurban,42.11122032230593,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Not Graduate,Unemployed,15000.0,16848.27033621654,133420.31105342277,120,0,Rural,27.186075654582908,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,0,Graduate,Salaried,48997.69434126922,2756.1272664204557,109803.98278802897,240,0,Urban,32.54119959397992,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Not Graduate,Salaried,65619.83735470065,29488.20108337716,133386.3649374956,120,1,Urban,34.7153492892966,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Self-Employed,60290.17998525308,1598.7510434521428,151001.3669902015,60,0,Semiurban,32.117295355693074,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,56369.936757286654,21509.65678779441,196870.3141234748,120,0,Urban,41.655834989924735,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,No,0,Not Graduate,Salaried,72809.59590401647,13546.505776861148,112580.84096544833,360,1,Rural,39.21777638060468,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Not Graduate,Salaried,54926.47844915238,0.0,129155.01819403052,300,1,Rural,37.76604862193832,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Not Graduate,Salaried,61457.48196031031,29846.41861876508,122993.04802681948,240,1,Urban,32.206095901111304,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Self-Employed,69012.26098862776,18363.22969321281,106663.36646698434,180,0,Rural,38.18037910727344,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,68196.37313857026,7382.396293173543,176079.75801762537,240,1,Semiurban,31.750439544856484,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Self-Employed,60290.17998525308,15233.852146585075,199391.72106539967,120,0,Rural,29.67708368395085,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Self-Employed,56390.40172818749,30050.620386083297,274265.6962266843,360,0,Urban,38.89211532803226,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Unemployed,98778.5799811657,29556.00479257298,164810.0221677419,360,0,Urban,34.240936159878224,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Salaried,88701.74798444471,26615.03048481976,152435.83396969037,120,1,Urban,45.96464170390165,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,83162.21747000136,9831.531168261714,90174.24759245336,300,1,Semiurban,25.134562478315974,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,54052.47841513787,30193.36351090644,148806.45158452736,300,0,Rural,44.65542929240135,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Not Graduate,Self-Employed,51344.52232823223,0.0,126065.39055304044,240,1,Semiurban,37.1749455635283,Rejected,Rejected,Rejected,Approved,Rejected
+Male,Yes,0,Graduate,Salaried,83685.13290392346,22489.361138059267,182186.7000596055,360,0,Semiurban,47.411121647656216,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,40172.15301087385,21865.67746753176,189606.86995727348,360,0,Urban,27.87006916240636,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Salaried,65155.05080285501,26672.177333043728,211857.54877393585,120,0,Semiurban,30.80240787697537,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Salaried,86563.88283698115,25522.111559570585,112671.83238650444,180,0,Rural,32.887728926402346,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Self-Employed,78823.63732839939,10492.597226972484,142590.5354798179,300,1,Urban,39.35536128879955,Approved,Approved,Approved,Approved,Approved
+Male,No,2,Graduate,Self-Employed,95917.55346191044,17567.507986617875,151967.78774970977,180,0,Urban,24.63134670797081,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Graduate,Self-Employed,53936.40434331449,15017.948728781072,84366.97196003608,120,0,Urban,23.92188433339277,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,2,Graduate,Salaried,55589.235416869255,19058.50266692899,154007.98802437767,180,1,Rural,37.63235251975101,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,63732.18246312716,40605.02959355684,137015.65682794657,60,0,Rural,28.524651619643567,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Salaried,87569.34710907616,20224.452109266946,121651.18044978606,240,0,Semiurban,40.414771481753,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Salaried,59888.07962341907,15657.886486489626,20000.0,180,1,Urban,35.37676214351848,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Self-Employed,76191.88871943772,0.0,175743.05899675802,120,1,Urban,38.2840244253482,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Self-Employed,69333.41963932163,5615.328942589151,185024.85315790816,120,0,Urban,53.539188010825214,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,No,0,Graduate,Salaried,80588.81111854082,0.0,208060.5701205807,240,0,Urban,36.52612237249073,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,3,Graduate,Unemployed,73496.38984333207,9349.395264488076,91639.52571928204,60,1,Urban,37.7493496801824,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,72275.41711579818,1587.4027276326233,82001.5893163863,240,0,Rural,21.0,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Not Graduate,Salaried,88969.98459785852,12941.60140078656,189169.236207712,300,1,Rural,31.55650225431931,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Not Graduate,Salaried,15000.0,14720.305855130176,151967.78774970977,180,1,Semiurban,49.21921001894808,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,37125.475853586766,22034.921482250247,195088.2343970142,240,1,Urban,38.39516067149441,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Self-Employed,67112.2669757132,0.0,143650.60933975098,360,1,Urban,42.10718066348714,Approved,Approved,Approved,Approved,Approved
+Male,Yes,3,Not Graduate,Salaried,60204.66122039174,4180.856312868671,90580.76646299646,300,1,Rural,21.0,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Not Graduate,Self-Employed,60681.66936518452,13823.45068397836,281265.2790134456,300,1,Semiurban,31.51989706230325,Approved,Approved,Rejected,Approved,Approved
+Female,Yes,1,Graduate,Self-Employed,51927.030735160064,10822.169874863812,168787.3440859829,120,1,Rural,40.464495889974216,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,75957.01402764278,22738.77173442822,248997.41841452997,240,0,Urban,35.71565717913845,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Graduate,Salaried,48672.108175705536,18886.472460333105,222774.9146039472,240,1,Semiurban,34.29005879699411,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Not Graduate,Salaried,81156.28361641592,15002.23947995788,87868.99275275425,360,0,Urban,46.2364684962491,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,1,Graduate,Self-Employed,76270.19272001277,21078.403387350085,151967.78774970977,180,1,Semiurban,31.927084795079114,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Salaried,62210.7063494788,14993.915176777104,153928.6610480563,180,1,Urban,40.099073231682496,Approved,Approved,Approved,Approved,Approved
+Female,Yes,0,Graduate,Salaried,58868.23022200209,35355.31456719595,38521.22129440613,300,1,Urban,33.739733306144764,Approved,Approved,Approved,Approved,Approved
+Male,No,1,Graduate,Self-Employed,49293.436280921545,27991.498205476677,134201.80243236508,360,0,Semiurban,35.54941273413164,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,32028.648523617176,19385.792909210053,112076.80385345676,240,1,Urban,32.344974882450146,Approved,Approved,Approved,Approved,Approved
+Male,Yes,2,Graduate,Self-Employed,44244.32496183522,12253.562506337026,20000.0,240,1,Semiurban,41.81754458172553,Approved,Approved,Approved,Approved,Approved
+Male,Yes,0,Graduate,Salaried,93398.09008702812,11769.576312269932,151967.78774970977,60,1,Semiurban,40.41629161140278,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Salaried,81803.66942040893,9226.579842916664,111990.38391295506,300,0,Urban,37.13270328744826,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,3,Graduate,Salaried,85620.32723470226,19919.93486836496,220311.61796312765,300,0,Rural,39.43886782256101,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Salaried,47646.962091313,0.0,263128.4404167659,180,0,Urban,37.82891724497241,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,2,Graduate,Self-Employed,37606.60210747713,5608.444302293183,233902.78002262977,300,0,Semiurban,27.74225983305997,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Graduate,Self-Employed,65285.36543291273,19414.197598929502,244490.69519469215,240,1,Urban,48.17884022590352,Approved,Approved,Approved,Approved,Approved
+Female,No,1,Graduate,Salaried,69849.02528016298,19371.26779731052,151830.18282815395,60,0,Urban,50.548453653314,Rejected,Rejected,Rejected,Rejected,Rejected
+Female,Yes,1,Not Graduate,Self-Employed,79514.267553385,17626.419878716904,155781.03952107168,240,0,Semiurban,35.5148531955192,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Self-Employed,55056.452349588064,24458.88156554639,215008.82634065696,60,0,Urban,39.20125999009065,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,2,Graduate,Self-Employed,32359.648626151247,27592.83711436168,195563.1141518912,180,0,Semiurban,33.5080224304515,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,72854.45519735088,26166.812750675224,204523.6084528497,300,0,Semiurban,33.6638226007117,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Not Graduate,Self-Employed,67779.57458704368,15142.87211883989,103352.57649134895,300,1,Semiurban,21.0,Approved,Approved,Approved,Approved,Approved
+Female,No,0,Graduate,Unemployed,55562.23457415462,20930.54050283021,211117.26282339875,60,1,Urban,49.25560409754961,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Salaried,64464.7782825832,11195.440958336489,151989.9727058008,180,1,Rural,42.10460264912665,Approved,Approved,Approved,Approved,Approved
+Female,Yes,1,Graduate,Salaried,80721.75302092513,10446.575768546874,134984.09287172637,180,1,Urban,31.67076536985044,Approved,Approved,Approved,Approved,Approved
+Male,Yes,1,Graduate,Self-Employed,62706.766957845815,9346.500474989058,207091.54638681168,60,0,Urban,27.72630537540634,Rejected,Rejected,Rejected,Rejected,Rejected
+Male,Yes,0,Graduate,Salaried,34340.15551622861,26799.42130038464,173009.88406150206,240,1,Semiurban,27.193801416023597,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Graduate,Salaried,55457.87984438148,26850.06983583016,163919.28476604412,60,1,Urban,38.134645799035326,Approved,Approved,Approved,Approved,Approved
+Male,No,0,Not Graduate,Salaried,40981.78540625536,23855.770816950448,234253.2172666592,60,1,Semiurban,33.790187071651665,Approved,Approved,Approved,Approved,Approved
